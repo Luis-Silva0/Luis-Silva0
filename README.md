@@ -34,6 +34,7 @@ Hi! I'm Luís Silva, someone with a passion for coding and security in software.
 <p>
    <a><img align="center" alt="java" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"> </a>
    <a><img align="center" alt="java" src="https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql&logoColor=white"> </a>
+   <a><img align="center" alt="java" src="https://img.shields.io/badge/MongoDB-%234ea94b?style=for-the-badge&logo=Prisma&logoColor=white"> </a>
    <a><img align="center" alt="java" src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white"> </a>
 </p>
 
